@@ -1,0 +1,22 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*private*key*
+
+# Runtime data
+*.db
+*.sqlite
+*.log
+__pycache__/
+*.pyc
+
+# Dashboard build
+node_modules/
+dist/
+
+.DS_Store
+.claude/
